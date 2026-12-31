@@ -3,11 +3,18 @@
 > A mini Jarvis for your mornings, inspired by Iron Man's AI assistant. Your iPhone checks the weather and talks you through it, in the style you choose. ☀️
 
 ## 🎬 Demo
-<img width="400" alt="IMG_8360" src="https://github.com/user-attachments/assets/cfaef204-2981-47f4-8ff2-ee4924d6aed4" />
-
+<table>
+<tr>
+<td width="50%" valign="top">
 https://github.com/user-attachments/assets/9889b202-3ed4-4ca3-93d5-ff64a6534b73
+</td>
+<td width="50%" valign="top">
 
+<img src="https://github.com/user-attachments/assets/cfaef204-2981-47f4-8ff2-ee4924d6aed4g" alt="Jarvis briefing on iPhone" width="100%">
 
+</td>
+</tr>
+</table>
 
 ## 🚀 Get your own
 
