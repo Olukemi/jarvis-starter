@@ -8,19 +8,54 @@ VIDEO GOES HERE
 
 ## 🚀 Get your own
 
-**1. Deploy the service** (needs GitHub, Vercel and [OpenRouter](https://openrouter.ai) accounts)
+**What you'll need:** an iPhone with the Shortcuts app and three free accounts.
 
-Create an OpenRouter API key, make up a password, then click the button and paste both in:
+| Service | What it does here |
+|---|---|
+| [GitHub](https://github.com) | Holds your copy of the code |
+| [Vercel](https://vercel.com) | Runs the code online, so you don't need a server |
+| [OpenRouter](https://openrouter.ai) | Gives the code access to AI models that write the briefing |
+
+### 1. Get an AI key 🔑
+
+1. Sign up at [openrouter.ai](https://openrouter.ai).
+2. Go to [Keys](https://openrouter.ai/settings/keys) and create one. The credit limit is optional.
+3. Copy it right away, as you may not be able to see it again.
+
+### 2. Put your copy online ▲
+
+1. Make up a password for your Jarvis. Don't reuse a real one.
+2. Click the button and sign in with GitHub.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Olukemi/jarvis-starter&env=JARVIS_PASSWORD,OPENROUTER_API_KEY&project-name=jarvis-starter&repository-name=jarvis-starter)
 
-**2. Add the shortcut**
+3. Paste your password into `JARVIS_PASSWORD` and your key into `OPENROUTER_API_KEY`, then deploy.
+4. Copy your project's address from Vercel. It ends in `.vercel.app`.
 
-On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/3857927ce0e744c1b522db4d54915073) and answer the setup questions. Your address looks like `https://YOUR-PROJECT.vercel.app/api/briefing`.
+A "not found" page at that address is normal. There is no website, only the service your shortcut talks to.
 
-**3. Wake up with it** ⏰
+### 3. Add the shortcut 📱
 
-Press play once to allow permissions. Then add an **Alarm → Is Stopped** automation that runs the shortcut without asking.
+1. On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/3857927ce0e744c1b522db4d54915073) and add it.
+2. Answer the setup questions. For the address, add `/api/briefing` to the end: `https://YOUR-PROJECT.vercel.app/api/briefing`
+3. Press play and allow the permissions it asks for. You should hear your briefing.
+
+### 4. Wake up with it ⏰
+
+Add an **Alarm → Is Stopped** automation that runs the shortcut without asking. Test it with your phone locked before relying on it.
+
+## 🩹 Troubleshooting
+
+To see errors, open your project in Vercel and check **Logs**.
+
+| What happens | What to try |
+|---|---|
+| "Sorry, wrong password" | Make sure the shortcut and Vercel have exactly the same password, with no extra spaces. The header name is `x-jarvis-password`. |
+| Changed a key or password and nothing happens | In Vercel, open **Deployments**, then **⋯** on the latest one and **Redeploy**. |
+| "I couldn't reach my brain" | Check Logs. Your OpenRouter key may be wrong, or you may have hit the daily limit. |
+| "Not found" or "method not allowed" | The address should end in `/api/briefing` and the method should be `POST`. |
+| Temperature shows twice | The Weather variable already includes it, so use that one variable on its own. |
+| Nothing happens after the alarm | Check the automation uses **Is Stopped** with a Clock app alarm and runs without asking. |
 
 ## ⚙️ How it works
 
