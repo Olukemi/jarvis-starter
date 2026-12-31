@@ -36,7 +36,7 @@ A "not found" page at that address is normal. There is no website, only the serv
 
 ### 3. Add the shortcut 📱
 
-1. On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/3857927ce0e744c1b522db4d54915073) and add it.
+1. On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/522db15c9e994677b8a17b1f6622e3f0) and add it.
 2. Answer the setup questions. For the address, add `/api/briefing` to the end: `https://YOUR-PROJECT.vercel.app/api/briefing`
 3. Press play and allow the permissions it asks for. You should hear your briefing.
 
