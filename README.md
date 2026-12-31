@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/9889b202-3ed4-4ca3-93d5-ff64a6534b73
 </td>
 <td width="50%" valign="top">
 
-<img width="400" alt="IMG_8360" src="https://github.com/user-attachments/assets/f76a1025-13ec-4f7c-8902-dabcfb5a54f5" />
+<img width="350" alt="IMG_8360" src="https://github.com/user-attachments/assets/f76a1025-13ec-4f7c-8902-dabcfb5a54f5" />
 
 </td>
 </tr>
