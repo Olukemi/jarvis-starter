@@ -37,7 +37,7 @@ A "not found" page at that address is normal. There is no website, only the serv
 ### 3. Add the shortcut 📱
 
 1. On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/522db15c9e994677b8a17b1f6622e3f0) and add it.
-2. Answer the setup questions. For the address, add `/api/briefing` to the end: `https://YOUR-PROJECT.vercel.app/api/briefing`
+2. Fill in your details: replace the address placeholder in **Get Contents of URL** with `https://YOUR-PROJECT.vercel.app/api/briefing`, put your password in **Headers** as `x-jarvis-password`, and edit `preferences` under **Request Body** to say how Jarvis should talk to you.
 3. **Set your location.** The **weather** block at the top starts as **Toronto**. Tap it and choose your preferred city, or **Current Location**.
 4. Press play and allow the permissions it asks for. You should hear your briefing with the weather.
 
