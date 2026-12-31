@@ -38,7 +38,8 @@ A "not found" page at that address is normal. There is no website, only the serv
 
 1. On your iPhone, open [Jarvis Starter](https://www.icloud.com/shortcuts/522db15c9e994677b8a17b1f6622e3f0) and add it.
 2. Answer the setup questions. For the address, add `/api/briefing` to the end: `https://YOUR-PROJECT.vercel.app/api/briefing`
-3. Press play and allow the permissions it asks for. You should hear your briefing.
+3. **Set your location.** The **weather** block at the top starts as **Toronto**. Tap it and choose your preferred city, or **Current Location**.
+4. Press play and allow the permissions it asks for. You should hear your briefing with the weather.
 
 ### 4. Wake up with it ⏰
 
