@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/9889b202-3ed4-4ca3-93d5-ff64a6534b73
 </td>
 <td width="50%" valign="top">
 
-<img width="400" src="https://github.com/user-attachments/assets/cfaef204-2981-47f4-8ff2-ee4924d6aed4g" alt="Jarvis briefing on iPhone">
+<img width="400" alt="IMG_8360" src="https://github.com/user-attachments/assets/f76a1025-13ec-4f7c-8902-dabcfb5a54f5" />
 
 </td>
 </tr>
